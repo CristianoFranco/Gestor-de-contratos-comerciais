@@ -18,6 +18,7 @@ def obter_feriados_brasil(ano):
         datetime(ano, 11, 2).date(),
         datetime(ano, 11, 15).date(),
         datetime(ano, 11, 20).date(),
+        datetime(ano, 12, 9).date(),
         datetime(ano, 12, 25).date(),
     ]
 
@@ -323,9 +324,9 @@ def executar_cron_geral():
                             f"- Cliente: {cliente}\n"
                             f"- Nº Proposta / Contrato: {num_prop}\n"
                             f"- Condição de Faturamento: {condicao}\n"
-                            f"- Data Prevista: AMANHÃ ({data_fatura.strftime('%d/%m/%Y')})\n"
+                            f"- Data Prevista: {data_fatura.strftime('%d/%m/%Y')}\n"
                             "- Status: 1 dia útil restante para emissão/envio\n\n"
-                            "Certifiquem-se de que todos os dados estão prontos para o faturamento de amanhã.\n\n"
+                            "Certifiquem-se de que todos os dados estão prontos para o próximo faturamento.\n\n"
                             "Atenciosamente,\n"
                             "Globex Multimodal"
                         )
